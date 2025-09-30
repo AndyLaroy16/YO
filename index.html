@@ -1,0 +1,59 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-template-rows: repeat(12, 1fr);
+            gap: 8px;
+            }
+
+        .div1 {
+            grid-column: 1 / span 6; /* empieza en 1, ocupa 6 columnas */
+            grid-row: 1 / span 8;    /* empieza en 1, ocupa 8 filas */
+        }
+
+        .div3 {
+            grid-column: 10 / span 3; 
+            grid-row: 1 / span 4;
+        }
+
+        .div4 {
+            grid-column: 7 / span 3;
+            grid-row: 1 / span 4;
+        }
+
+        .div5 {
+            grid-column: 1 / span 3;
+            grid-row: 9 / span 4;
+        }
+
+        .div6 {
+            grid-column: 4 / span 3;
+            grid-row: 9 / span 4;
+        }
+
+        .div7 {
+            grid-column: 7 / span 6;
+            grid-row: 5 / span 8;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        </style>
+</head><body>
+  <div class="parent">
+    <div class="div1"><img src="archivenme/death.jpg" alt=""></div>
+    <div class="div3"><img src="archivenme/hetero.jpg" alt=""></div>
+    <div class="div4"><img src="archivenme/oldi.jpg" alt=""></div>
+    <div class="div5"><img src="archivenme/orange.jpg" alt=""></div>
+    <div class="div6"><img src="archivenme/wapo.jpg" alt=""></div>
+    <div class="div7"><img src="archivenme/scar.jpg" alt=""></div>
+  </div>
+
+</body></html>
